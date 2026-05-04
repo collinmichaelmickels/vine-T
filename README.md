@@ -176,7 +176,7 @@ genuine rather than placeholder bytes. Token 5 fails because its payload was
 corrupted after signing, so the recomputed MAC no longer matches. The two
 `unsupported` lines are honest limits, not passes.
 
-## Output format as a contract
+## Output format as a contract 
  
 The `audit` output at the top of this page is a stable format. Each field is
 defined here so you can parse it or diff it with confidence. 
