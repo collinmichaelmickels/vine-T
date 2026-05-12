@@ -9,7 +9,7 @@
 ```
 $ PYTHONPATH=src python -m tokenscope audit samples/tokens.txt
 tokenscope audit
-source: samples\tokens.txt
+source: samples\tokens.txt  
 tokens: 6
 now:    1767225600
 policy:
