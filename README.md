@@ -25,7 +25,7 @@ token[0] alg=HS256 findings=1
 token[1] alg=none findings=1
   [HIGH] TS002 alg is 'none': token is unsecured and any signature is ignored
 token[2] alg=HS256 findings=2
-  [HIGH] TS004 HMAC alg HS256 under a policy that also allows RSA: algorithm confusion risk if an RSA public key is used as the HMAC secret
+  [HIGH] TS004 HMAC alg HS256 under a policy that also allows RSA: algorithm confusion risk if an RSA public key is used as the HMAC secret 
   [HIGH] TS008 token expired at 1767222000, before now 1767225600 (skew 60)
 token[3] alg=HS256 findings=2
   [HIGH] TS004 HMAC alg HS256 under a policy that also allows RSA: algorithm confusion risk if an RSA public key is used as the HMAC secret
