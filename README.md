@@ -194,7 +194,7 @@ defined here so you can parse it or diff it with confidence.
 Findings are sorted by severity (high, medium, low, info) and then by rule id, 
 so the same input always yields the same order.         
                         
-## The findings                        
+## The findings                         
 
 | Rule  | Severity | Fires when                                                        |
 | ----- | -------- | ----------------------------------------------------------------- |
