@@ -192,7 +192,7 @@ defined here so you can parse it or diff it with confidence.
 | `summary:` block              | counts per severity and the grand total                     |
 
 Findings are sorted by severity (high, medium, low, info) and then by rule id, 
-so the same input always yields the same order.    
+so the same input always yields the same order.     
               
 ## The findings                 
 
