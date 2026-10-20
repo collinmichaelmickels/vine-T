@@ -191,7 +191,7 @@ defined here so you can parse it or diff it with confidence.
 | `  [SEV] RULE message`        | one finding: severity, rule id, and the fact that fired it   |
 | `summary:` block              | counts per severity and the grand total                     |
 
-Findings are sorted by severity (high, medium, low, info) and then by rule id,
+Findings are sorted by severity (high, medium, low, info) and then by rule id, 
 so the same input always yields the same order.  
     
 ## The findings   
