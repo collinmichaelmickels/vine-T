@@ -179,7 +179,7 @@ corrupted after signing, so the recomputed MAC no longer matches. The two
 ## Output format as a contract
 
 The `audit` output at the top of this page is a stable format. Each field is
-defined here so you can parse it or diff it with confidence.
+defined here so you can parse it or diff it with confidence. 
    
 | Line                          | Meaning                                                      |
 | ----------------------------- | ----------------------------------------------------------- |
@@ -192,7 +192,7 @@ defined here so you can parse it or diff it with confidence.
 | `summary:` block              | counts per severity and the grand total                     |
 
 Findings are sorted by severity (high, medium, low, info) and then by rule id, 
-so the same input always yields the same order.  
+so the same input always yields the same order.   
         
 ## The findings     
 
