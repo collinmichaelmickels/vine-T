@@ -13,7 +13,7 @@ source: samples\tokens.txt
 tokens: 6
 now:    1767225600
 policy:
-  max_lifetime_seconds: 3600
+  max_lifetime_seconds: 3600 
   clock_skew_seconds:   60
   key_rotation:         yes
   max_payload_bytes:    4096
