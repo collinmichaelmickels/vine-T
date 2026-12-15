@@ -181,7 +181,7 @@ corrupted after signing, so the recomputed MAC no longer matches. The two
 The `audit` output at the top of this page is a stable format. Each field is
 defined here so you can parse it or diff it with confidence.
 
-| Line                          | Meaning                                                     |
+| Line                          | Meaning                                                      |
 | ----------------------------- | ----------------------------------------------------------- |
 | `source:`                     | the file path passed on the command line                    |
 | `tokens:`                     | how many non-comment lines were read                        |
